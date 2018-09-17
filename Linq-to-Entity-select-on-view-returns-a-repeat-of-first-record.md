@@ -1,0 +1,1 @@
+https://social.msdn.microsoft.com/Forums/en-US/3a4a52d5-8a82-4b9c-965f-edf0a6318657/linq-to-entity-select-on-view-returns-a-repeat-of-first-record?forum=adodotnetentityframework
