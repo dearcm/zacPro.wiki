@@ -1,0 +1,1 @@
+https://confluence.atlassian.com/kb/connecting-to-ssl-services-802171215.html
