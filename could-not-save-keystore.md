@@ -1,1 +1,1 @@
-以管理员身份运行
+以管理员身份运行KeyStore Explorer
